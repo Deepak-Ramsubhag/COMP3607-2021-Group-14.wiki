@@ -1,3 +1,3 @@
 
-
-Major requirements and use cases, Target students
+### Major requirements
+ and use cases, Target students
