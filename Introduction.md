@@ -24,18 +24,18 @@ to assist in locating the file to be renamed. The program would create a folder 
 main directory and then proceed to rename the file and write it to that directory.
 <br/><br/>
 
-Success criteria:<br/>
+**Success criteria:**<br/>
 Each assignment file is copied from the ‘filesToRename’ folder and is renamed to the specified
 naming convention and is placed in the nested folder, ‘renamedFiles’. The program should also
 create a list of Students who did not submit an assignment.<br/><br/>
 
-Constraints:<br/>
+**Constraints:**<br/>
 The CSV file obtained from myelearning must abide by a strict format.<br/><br/>
 
-Risks:<br/>
+**Risks:**<br/>
 Requirements change: Code may need to be refactored for new naming convention changes.<br/><br/>
 
-Assumptions:<br/>
+**Assumptions:**<br/>
 * The original assignment files will not be deleted in the ‘filesToRename’ folder.
 * The CSV file contains the correct data on each student for the corresponding assignment files.
 * Any zipped folders should contain a nested folder of the same name with all the relevant files.
