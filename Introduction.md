@@ -18,4 +18,7 @@ documents follow the same naming convention. It also assesses which students hav
 submissions. This allows lecturers/tutors to manage student submission files in an efficient manner.
 <br/>
 <br/>
-### 
+The project will utilize a CSV (Comma Separated Value) file to get data required for the
+renaming of assignment files, assessing which student submitted assignments as well as data
+to assist in locating the file to be renamed. The program would create a folder nested in the
+main directory and then proceed to rename the file and write it to that directory.
