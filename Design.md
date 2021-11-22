@@ -7,13 +7,16 @@ Two design patterns were used in this project:<br/>
 ### Strategy design pattern<br/>
 
 The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.<br/><br/>
+
 Thus, there is a RenamingStrategy interface and two classes implement this interface, BasicRenamingStrategy and HardRenamingStrategy.<br/><br/>
+
 The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
+
 Benefits of the strategy design pattern include:
-* The formation of families with related algorithms
-* It serves as alternative to subclassing
-* The strategies eliminate conditional statements
-* A choice of implementations are available
+* The formation of families with related algorithms.
+* It serves as alternative to subclassing.
+* The strategies eliminate conditional statements.
+* A choice of implementations are available.
 
 <br/>The diagram below isolates the strategy design pattern from the class diagram.<br/>
  
@@ -23,11 +26,21 @@ Benefits of the strategy design pattern include:
 <br/>
 
 
-
 ### Iterator design pattern<br/>
-<br/>
+
+The iterator design pattern was utilized as multiple traversals would happen across StudentData elements and a uniform traversal interface was beneficial.<br/><br/>
+
+There is an Iterator interface which is implemented by the StudentDataIterator class. There is also an Aggregate interface which is implemented by the StudentDataCollection class. This class creates and instantiates the private studentDataIterator class.<br/><br/>
+
+The StudentDataCollection class is utilized by the FileRenamer and the MissingSubmission classes.<br/>
 <br/>
 
+Benefits of the iterator design pattern include:
+* The iterator design pattern uses Single Responsibility and Open/Closed SOLID principles.
+* Code is much more reasonable without the need for loop syntax across sections of the codebase.
+* There can be parallel iteration iteration over the same collection as each iterator object contains its own iteration state.
+
+<br/>The diagram below isolates the iterator design pattern from the class diagram.<br/>
 
 
 
