@@ -23,8 +23,6 @@ Benefits of the strategy design pattern include:
 ![strategy](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Strategy%20design%20pattern.png)
 <br/>
 ***
-<br/>
-
 
 ### Iterator design pattern<br/>
 
@@ -42,6 +40,6 @@ Benefits of the iterator design pattern include:
 
 <br/>The diagram below isolates the iterator design pattern from the class diagram.<br/>
 
-
+![iterator](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Iterator%20design%20pattern.png)
 
 Conformance to SOLID
