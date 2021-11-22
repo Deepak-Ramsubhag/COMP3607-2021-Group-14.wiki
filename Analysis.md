@@ -10,4 +10,6 @@ The application is able to:
 
  ### Use Cases
 
- Target students
+***
+
+ ### Target students
