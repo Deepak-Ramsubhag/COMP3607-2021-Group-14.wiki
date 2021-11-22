@@ -13,7 +13,7 @@ Thus, there is a RenamingStrategy interface and two classes implement this inter
 The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
 
 Benefits of the strategy design pattern include:
-* This pattern maximizes cohesion and minimizes coupling.
+* This pattern utilizes the open/closed SOLID principle.
 * The formation of families with related algorithms.
 * It serves as alternative to subclassing.
 * The strategies eliminate conditional statements.
@@ -43,4 +43,7 @@ Benefits of the iterator design pattern include:
 
 ![iterator](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Iterator%20design%20pattern.png)
 
-Conformance to SOLID
+
+***
+## Conformance to SOLID Principles
+For this project, SOLID principles have been followed where possible. The use of design patterns have aided greatly in this. The strategy design pattern has enforced the Open/Closed principle  where as the iterator design pattern supports the Single Responsibility and Open/Closed principles.
