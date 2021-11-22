@@ -9,6 +9,7 @@ Iterator design pattern
 <br/>
 <br/>
 The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.
+![strategy](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Strategy%20design%20pattern.png)
 
 
 
