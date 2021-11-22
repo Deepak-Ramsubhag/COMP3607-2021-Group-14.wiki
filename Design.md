@@ -3,7 +3,6 @@
 ***
 
 ### Design Patterns
-Strategy 
-Iterator
+Two design patterns were used in this project:<br/>Iterator design pattern<br/>Strategy design pattern
 
 Conformance to SOLID, Class Diagram
