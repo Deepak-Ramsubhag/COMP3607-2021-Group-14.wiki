@@ -8,7 +8,7 @@ Two design patterns were used in this project:<br/>
 
 The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.<br/><br/>
 Thus, there is a RenamingStrategy interface and two classes implement this interface, BasicRenamingStrategy and HardRenamingStrategy.<br/><br/>
-The FileRenamer class sets the renaming strategy to be used based on the format of the current file being renamed.<br/><br/>
+The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
 Benefits of the strategy design pattern include:
 * The formation of families with related algorithms
 * It serves as alternative to subclassing
@@ -20,6 +20,7 @@ Benefits of the strategy design pattern include:
 ![strategy](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Strategy%20design%20pattern.png)
 <br/>
 ***
+<br/>
 
 
 
