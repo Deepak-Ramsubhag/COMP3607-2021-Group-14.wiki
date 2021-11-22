@@ -13,6 +13,7 @@ Thus, there is a RenamingStrategy interface and two classes implement this inter
 The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
 
 Benefits of the strategy design pattern include:
+* This pattern maximizes cohesion and minimizes coupling.
 * The formation of families with related algorithms.
 * It serves as alternative to subclassing.
 * The strategies eliminate conditional statements.
