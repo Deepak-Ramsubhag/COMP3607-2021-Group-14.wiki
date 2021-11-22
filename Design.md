@@ -15,10 +15,12 @@ Benefits of the strategy design pattern include:
 * The strategies eliminate conditional statements
 * A choice of implementations are available
 
-The diagram below isolates the strategy design pattern from the class diagram.<br/>
+<br/>The diagram below isolates the strategy design pattern from the class diagram.<br/>
  
-
 ![strategy](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Strategy%20design%20pattern.png)
+<br/>
+***
+
 
 
 ### Iterator design pattern<br/>
