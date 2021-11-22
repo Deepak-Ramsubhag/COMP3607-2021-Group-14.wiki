@@ -46,4 +46,4 @@ Benefits of the iterator design pattern include:
 
 ***
 ## Conformance to SOLID Principles
-For this project, SOLID principles have been followed where possible. The use of design patterns have aided greatly in this. The strategy design pattern has enforced the Open/Closed principle  where as the iterator design pattern supports the Single Responsibility and Open/Closed principles.
+For this project, SOLID principles have been followed where possible. The use of design patterns has aided greatly in this. The strategy design pattern has enforced the Open/Closed principle  where as the iterator design pattern supports the Single Responsibility and Open/Closed principles.
