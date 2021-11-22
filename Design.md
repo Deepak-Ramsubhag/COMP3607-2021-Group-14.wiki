@@ -1,18 +1,20 @@
-### Class Diagram
+## Class Diagram
 [ ![](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Class%20diagram%20-%20Project.png) ](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Class%20diagram%20-%20Project.png)
 ***
 
-### Design Patterns
+## Design Patterns
 Two design patterns were used in this project:<br/>
-Strategy design pattern<br/>
-Iterator design pattern
+### Strategy design pattern<br/>
 <br/>
-<br/>
-The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.
+The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.<br/>
+Thus, there is a RenamingStrategy interface and two classes implement this interface, BasicRenamingStrategy and HardRenamingStrategy. 
 ![strategy](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Strategy%20design%20pattern.png)
 
+### Iterator design pattern<br/>
+<br/>
+<br/>
 
 
 
 
-Conformance to SOLID, Class Diagram
+Conformance to SOLID
