@@ -6,5 +6,8 @@ The application is able to:
 * rename one or more PDF submission files based on a particular naming convention.
 * produce a list of missing submission files based on a CSV file.
 
+***
 
- and use cases, Target students
+ ### Use Cases
+
+ Target students
