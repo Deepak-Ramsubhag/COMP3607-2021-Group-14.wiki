@@ -1,4 +1,7 @@
-Design Patterns:
+### Class Diagram
+
+
+Design Patterns
 Strategy 
 Iterator
 
