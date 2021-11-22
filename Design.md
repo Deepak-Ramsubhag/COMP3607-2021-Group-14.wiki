@@ -3,6 +3,15 @@
 ***
 
 ### Design Patterns
-Two design patterns were used in this project:<br/>Iterator design pattern<br/>Strategy design pattern
+Two design patterns were used in this project:<br/>
+Strategy design pattern<br/>
+Iterator design pattern
+<br/>
+<br/>
+The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.
+
+
+
+
 
 Conformance to SOLID, Class Diagram
