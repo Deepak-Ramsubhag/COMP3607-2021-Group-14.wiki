@@ -9,8 +9,8 @@ The application is able to:
 ***
 
 ## Use Cases
-Use Case 1:<b\r>
-In the first use case, we will place 49 valid pdf files with the basic naming convention and a valid CSV with the 49 corresponding students in the filesToRename folder. Take note of the pdf file submission of Guadeloupe De La Vega who has four names. After running the main class of the project, a nested folder named RenamedFiles is created and all the files placed in the filesToRename folder will be renamed to the specified naming convention that myElearning requires. There are 49 renamed files, 0 flagged submissions and 0 students with missing submissions. The Missing Submissions CSV has no students in it. The file with Guadeloupe De La Vega has been renamed correctly with no issues which highlights the application’s ability to rename files with multiple names. It is recommended that the user checks all files that were invalid as well as check the list of missing submissions. It is recommended that the user retrieves all renamed files.
+### Use Case 1:<br/>
+49 valid pdf files with the basic naming convention and a valid CSV with the 49 corresponding students are placed in the filesToRename folder. The main class of the project is run and nested folder named RenamedFiles is created and all the files placed in the filesToRename folder is renamed to the specified naming convention that myElearning requires. There are 49 renamed files, 0 flagged submissions and 0 students with missing submissions. The Missing Submissions CSV has no students in it. All the renamed files are then retrieved.
  
 Corresponding test case ...
 
