@@ -37,4 +37,4 @@ A zipped folder named mixedSample containing a nested folder with the same name 
 ***
 
  ### Target users
-Lecturers/tutors that use myElearning who have to handle large amount of submission files can greatly benefit from this project.
+Lecturers/tutors that use myElearning who have to handle large amount of submission files can greatly benefit from this project allowing them to operate with greater efficiency.
