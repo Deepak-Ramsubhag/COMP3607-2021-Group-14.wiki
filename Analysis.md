@@ -23,7 +23,6 @@ Actors: Lecturer<br/><br/>
 
 Use Case: Rename valid and invalid basic files<br/><br/>
 Actors: Lecturer<br/><br/>
-
 A zipped folder named sample3 case_iii containing a nested folder with the same name is placed in the filesToRename folder. This folder contains 49 pdf files with 30 being valid of the basic naming convention as well as a CSV file with 49 names. The main class of the project is run and a nested folder named RenamedFiles is created and all the valid files placed in the filesToRename folder is renamed to the specified naming convention that myElearning requires. There are 30 renamed files, 19 flagged submissions and 19 students with missing submissions. The Missing Submissions CSV has the 19 students  who did not submit an assignment. The lecturer retrieves all renamed files and checks all files that were invalid as well as check the list of missing submissions.
  
 
