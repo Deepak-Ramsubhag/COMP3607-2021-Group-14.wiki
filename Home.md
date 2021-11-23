@@ -13,6 +13,7 @@ As students of the University of the West Indies who are enrolled in the Compute
 ***
 
 ## Project Scope
+### Purpose
 This project seeks to automate the renaming process of assignment marked up files using the
 appropriate naming conventions with minimal user input. This would assist in avoiding the
 tedious task of renaming hundreds of individual assignments as well as ensuring that all marked
