@@ -35,5 +35,5 @@ Actors: Lecturer<br/><br/>
 A zipped folder named mixedSample containing a nested folder with the same name is placed in the filesToRename folder. This folder contains 49 valid pdf files with 15 having the basic naming convention, 15 needing no renaming  and 19 with some sort of information on a student. This folder also contains a CSV file with 49 names. The main class of the project is run and a nested folder named RenamedFiles is created. All the files placed in the filesToRename folder is renamed to the specified naming convention that myElearning requires. There are 49 renamed files, 0 flagged submissions and 0 students with missing submissions. The lecturer retrieves all renamed files which were renamed from differentformats.
 ***
 
- ### Target users
+ ## Target users
 Lecturers/tutors that use myElearning who have to handle large amount of submission files can greatly benefit from this project allowing them to operate with greater efficiency.
