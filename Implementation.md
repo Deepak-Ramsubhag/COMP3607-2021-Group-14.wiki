@@ -1,6 +1,6 @@
 ## How to run 
-Users simply need to execute the main class, FileFixer.java.<br/><br/>
-All renamed files and a CSV file highlighting missing submissions will be in a newly formed nested folder, renamedFiles. The renamedFiles folder is located in the project folder.<br/><br/>
+Users simply need to execute the main class, FileFixer.java, after placing the files to be renamed as well as a valid CSV in the filesToRename folder located in the project folder.<br/><br/>
+All renamed files and a CSV file highlighting missing submissions will be in a newly formed nested folder, renamedFiles.<br/><br/>
 
 In order to run if the user has used the application already, they should remove the renamedFiles folder. They should ensure that any folders unzipped from the zip folder is deleted and the renamedFiles folder contains only what is specified in the set up requirements.<br/>
 
