@@ -10,6 +10,8 @@ The strategy design pattern was utilized as different variants of algorithms wer
 
 Thus, there is a RenamingStrategy interface and two classes implement this interface, BasicRenamingStrategy and HardRenamingStrategy.<br/><br/>
 
+[RenamingStrategy](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/RenamingStrategy.html)
+
 The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
 
 Benefits of the strategy design pattern include:
