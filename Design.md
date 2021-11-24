@@ -29,7 +29,7 @@ Benefits of the strategy design pattern include:
 
 The iterator design pattern was utilized as multiple traversals would happen across StudentData elements and a uniform traversal interface was beneficial.<br/><br/>
 
-There is an Iterator interface which is implemented by the StudentDataIterator class. There is also an Aggregate interface which is implemented by the StudentDataCollection class. This class creates and instantiates the private studentDataIterator class.<br/><br/>
+There is an Iterator interface which is implemented by the StudentDataIterator class. There is also an Aggregate interface which is implemented by the StudentDataCollection class. This class creates and instantiates the private StudentDataIterator class.<br/><br/>
 
 The StudentDataCollection class is utilized by the FileRenamer and the MissingSubmission classes.<br/>
 <br/>
