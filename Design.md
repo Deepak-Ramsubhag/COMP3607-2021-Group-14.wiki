@@ -1,8 +1,7 @@
 ## Class Diagram
 [ ![classdiagram](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Class%20diagram%20-%20Project.png) ](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/blob/main/Project%20diagrams/Class%20diagram%20-%20Project.png)
 ***
-## Javadoc
-[Javadoc](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/tree/main/javadoc)
+
 ## Design Patterns
 Two design patterns were used in this project:<br/>
 ### Strategy design pattern<br/>
@@ -48,3 +47,9 @@ Benefits of the iterator design pattern include:
 ***
 ## Conformance to SOLID Principles
 For this project, SOLID principles have been followed where possible. The use of design patterns has aided greatly in this. The strategy design pattern has enforced the Open/Closed principle  where as the iterator design pattern supports the Single Responsibility and Open/Closed principles.
+
+***
+
+
+## Javadoc
+[Javadoc](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/tree/main/javadoc)
