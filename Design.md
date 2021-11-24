@@ -30,9 +30,9 @@ Benefits of the strategy design pattern include:
 
 The iterator design pattern was utilized as multiple traversals would happen across [StudentData](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/StudentData.html) elements and a uniform traversal interface was beneficial.<br/><br/>
 
-There is an Iterator interface which is implemented by the StudentDataIterator class. There is also an Aggregate interface which is implemented by the StudentDataCollection class. This class creates and instantiates the private StudentDataIterator class.<br/><br/>
+There is an [Iterator](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/Iterator.html) interface which is implemented by the StudentDataIterator class. There is also an Aggregate interface which is implemented by the [StudentDataCollection](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/StudentDataCollection.html) class. This class creates and instantiates the private StudentDataIterator class.<br/><br/>
 
-The StudentDataCollection class is utilized by the FileRenamer and the MissingSubmission classes.<br/>
+The [StudentDataCollection](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/StudentDataCollection.html) class is utilized by the [FileRenamer](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/FileRenamer.html) and the [MissingSubmission](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/MissingSubmissions.html) classes.<br/>
 <br/>
 
 Benefits of the iterator design pattern include:
