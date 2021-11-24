@@ -9,7 +9,7 @@ Two design patterns were used in this project:<br/>
 The strategy design pattern was utilized as different variants of algorithms were required to rename a PDF file based on its original format.<br/><br/>
 
 Thus, there is a RenamingStrategy interface and two classes implement this interface, BasicRenamingStrategy and HardRenamingStrategy.<br/><br/>
-
+Javadoc links:
 [RenamingStrategy](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/RenamingStrategy.html)
 
 The FileRenamer class has a renaming strategy and sets the strategy to be used based on the format of the current file being renamed.<br/><br/>
@@ -54,4 +54,4 @@ For this project, SOLID principles have been followed where possible. The use of
 
 
 ## Javadoc
-[Javadoc](https://github.com/Deepak-Ramsubhag/COMP3607-2021-Group-14/tree/main/javadoc)
+[Javadoc](https://deepak-ramsubhag.github.io/COMP3607-2021-Group-14/comp3607_group_14/package-summary.html)
